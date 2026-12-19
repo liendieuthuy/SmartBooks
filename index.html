@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 
 <head>
@@ -15,7 +15,7 @@
   <style>
     :root {
       --or: #FF8040;
-      --or-d: #B4470F;
+      --or-d: #ff8040;
       --or-dd: #8F3509;
       --or-t: #FFF3EB;
       --or-t2: #FFE4D3;
@@ -5023,355 +5023,12 @@
       }
     }
 
-    /* ---- Trang Giải pháp ---- */
-    .sol-hero {
-      position: relative;
-      overflow: hidden;
-      isolation: isolate
-    }
-
-    .sol-hero-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: -2
-    }
-
-    .sol-hero-veil {
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background: linear-gradient(100deg, rgba(8, 23, 41, .93) 0%, rgba(8, 23, 41, .78) 48%, rgba(14, 38, 64, .58) 100%)
-    }
-
-    .sol-hero-in {
-      padding: 58px 0 44px;
-      color: #fff
-    }
-
-    .sol-kicker {
-      font-size: 12.5px;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-      font-weight: 700;
-      color: #ffb98a;
-      margin: 0 0 10px
-    }
-
-    .sol-hero-in h1 {
-      font-size: clamp(1.7rem, 3.4vw, 2.5rem);
-      line-height: 1.22;
-      margin: 0;
-      max-width: 17ch;
-      color: #fff
-    }
-
-    .sol-sub {
-      margin: 12px 0 0;
-      max-width: 52ch;
-      font-size: 1.02rem;
-      color: rgba(255, 255, 255, .85)
-    }
-
-    .sol-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 22px
-    }
-
-    .sol-cta .btn-g {
-      background: rgba(255, 255, 255, .12);
-      color: #fff;
-      border: 1px solid rgba(255, 255, 255, .45)
-    }
-
-    .sol-cta .btn-g:hover {
-      background: rgba(255, 255, 255, .2)
-    }
-
-    .sol-statrow {
-      justify-content: flex-start;
-      gap: 14px;
-      margin: 32px 0 0
-    }
-
-    .sol-statrow .stat-box {
-      padding: 12px 20px;
-      transition: transform .18s, box-shadow .18s
-    }
-
-    .sol-statrow .stat-box:hover {
-      transform: translateY(-3px) scale(1.03);
-      box-shadow: 0 12px 28px rgba(255, 128, 64, .3)
-    }
-
-    .sol-statrow .stat-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px
-    }
-
-    .sol-statrow .stat-icon svg {
-      width: 19px;
-      height: 19px
-    }
-
-    .sol-statrow .stat-val {
-      font-size: 1.45rem;
-      color: var(--or-d, #B4470F)
-    }
-
-    .sol-statrow .stat-lbl {
-      color: #3E4C59
-    }
-
-    @media (max-width:640px) {
-      .sol-statrow .stat-box {
-        flex: 1 1 calc(50% - 7px);
-        padding: 11px 14px
-      }
-    }
-
-    .sol-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px
-    }
-
-    @media (max-width:980px) {
-      .sol-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr))
-      }
-    }
-
-    @media (max-width:620px) {
-      .sol-grid {
-        grid-template-columns: 1fr
-      }
-    }
-
-    .sol-card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: var(--r);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: box-shadow .15s, border-color .15s, transform .15s
-    }
-
-    .sol-card:hover {
-      box-shadow: var(--sh2);
-      border-color: var(--or);
-      transform: translateY(-2px)
-    }
-
-    .sol-card-media {
-      position: relative;
-      height: 158px;
-      overflow: hidden
-    }
-
-    .sol-card-media img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform .45s cubic-bezier(.4, 0, .2, 1)
-    }
-
-    .sol-card:hover .sol-card-media img {
-      transform: scale(1.06)
-    }
-
-    .sol-card-veil {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(10, 26, 46, 0) 0%, rgba(10, 26, 46, .32) 46%, rgba(10, 26, 46, .84) 100%)
-    }
-
-    .sol-card-media h3 {
-      position: absolute;
-      left: 16px;
-      right: 16px;
-      bottom: 13px;
-      margin: 0;
-      font-size: 1.02rem;
-      font-weight: 700;
-      line-height: 1.3;
-      color: #fff;
-      text-shadow: 0 1px 3px rgba(0, 0, 0, .5)
-    }
-
-    .sol-card-body {
-      padding: 14px 16px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      flex: 1
-    }
-
-    .sol-card-body p {
-      margin: 0;
-      font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--mut)
-    }
-
-    .sol-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: auto
-    }
-
-    .sol-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 5px 11px 5px 6px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: #fff;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--ink);
-      text-decoration: none !important;
-      transition: border-color .15s, background .15s
-    }
-
-    .sol-chip:hover {
-      border-color: var(--or);
-      background: #FFF6F0
-    }
-
-    .sol-chip-logo {
-      width: 22px;
-      height: 22px;
-      object-fit: contain;
-      border-radius: 5px;
-      flex: 0 0 auto
-    }
-
-    .sol-chip-mono {
-      width: 22px;
-      height: 22px;
-      border-radius: 6px;
-      display: grid;
-      place-items: center;
-      color: #fff;
-      font-size: 9.5px;
-      font-weight: 800;
-      letter-spacing: .02em;
-      flex: 0 0 auto
-    }
-
-    .sol-flow {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px
-    }
-
-    @media (max-width:860px) {
-      .sol-flow {
-        grid-template-columns: repeat(2, minmax(0, 1fr))
-      }
-    }
-
-    @media (max-width:520px) {
-      .sol-flow {
-        grid-template-columns: 1fr
-      }
-    }
-
-    .sol-flow li {
-      position: relative;
-      padding: 22px 18px 20px;
-      border: 1.5px solid color-mix(in srgb, var(--sc) 32%, #fff);
-      border-radius: 16px;
-      background: linear-gradient(160deg, #fff 55%, color-mix(in srgb, var(--sc) 10%, #fff) 100%);
-      overflow: hidden;
-      transition: transform .2s cubic-bezier(.4, 0, .2, 1), box-shadow .2s, border-color .2s
-    }
-
-    .sol-flow li:hover {
-      transform: translateY(-5px) scale(1.035);
-      border-color: var(--sc);
-      box-shadow: 0 16px 34px color-mix(in srgb, var(--sc) 28%, transparent)
-    }
-
-    .sol-flow-bar {
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      width: 5px;
-      background: var(--sc)
-    }
-
-    .sol-flow li::after {
-      content: '';
-      position: absolute;
-      right: -34px;
-      top: -34px;
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      background: var(--sc);
-      opacity: .1;
-      transition: transform .3s
-    }
-
-    .sol-flow li:hover::after {
-      transform: scale(1.5)
-    }
-
-    .sol-step {
-      position: relative;
-      display: inline-grid;
-      place-items: center;
-      width: 44px;
-      height: 44px;
-      border-radius: 13px;
-      background: var(--sc);
-      color: #fff;
-      font-size: 1.05rem;
-      font-weight: 800;
-      line-height: 1;
-      box-shadow: 0 6px 16px color-mix(in srgb, var(--sc) 42%, transparent)
-    }
-
-    .sol-flow h4 {
-      position: relative;
-      margin: 12px 0 5px;
-      font-size: 1.02rem;
-      color: var(--ink)
-    }
-
-    .sol-flow p {
-      position: relative
-    }
-
-    .sol-flow p {
-      margin: 0;
-      font-size: 13px;
-      line-height: 1.5;
-      color: var(--mut)
-    }
-
     .eco-card {
-      background: #10243f;
+      background: #fff;
       border: 1px solid var(--line);
       border-radius: var(--r);
       overflow: hidden;
-      height: 238px;
+      height: 160px;
       position: relative;
       cursor: pointer;
       text-decoration: none !important;
@@ -5384,36 +5041,11 @@
       border-color: var(--or);
     }
 
-    .eco-card-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform .45s cubic-bezier(.4, 0, .2, 1)
-    }
-
-    .eco-card:hover .eco-card-bg {
-      transform: scale(1.06)
-    }
-
-    .eco-card-veil {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(10, 26, 46, 0) 0%, rgba(10, 26, 46, .30) 42%, rgba(10, 26, 46, .82) 100%);
-      pointer-events: none
-    }
-
     .eco-card-top {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      padding: 16px 18px 18px;
+      padding: 14px 16px 12px;
       display: flex;
       flex-direction: column;
-      gap: 10px
+      gap: 8px
     }
 
     .eco-card-icon {
@@ -5431,30 +5063,24 @@
     }
 
     .eco-card-title {
-      font-size: 1.02rem;
+      font-size: .95rem;
       font-weight: 700;
-      color: #fff;
+      color: var(--ink);
       line-height: 1.3;
-      margin: 0;
-      text-shadow: 0 1px 3px rgba(0, 0, 0, .45)
+      margin: 0
     }
 
     .eco-card-hint {
-      font-size: 12.5px;
-      color: rgba(255, 255, 255, .82);
-      margin: 2px 0 0;
-      line-height: 1.4;
-      text-shadow: 0 1px 3px rgba(0, 0, 0, .45)
-    }
-
-    .eco-card-icon {
-      box-shadow: 0 2px 8px rgba(0, 0, 0, .25)
+      font-size: 12px;
+      color: var(--mut);
+      margin: 0;
+      line-height: 1.4
     }
 
     .eco-card-desc {
       position: absolute;
       inset: 0;
-      background: linear-gradient(145deg, rgba(192, 80, 16, .95) 0%, rgba(143, 53, 9, .97) 100%);
+      background: linear-gradient(145deg, #c05010 0%, #8F3509 100%);
       color: #fff;
       padding: 18px;
       display: flex;
@@ -5875,8 +5501,29 @@
     }
 
     /* ===== Footer ===== */
+    .ftr {
+      padding: 36px 0 20px
+    }
+
     .ftr-g {
-      grid-template-columns: 1.4fr 1fr 1fr 1fr
+      grid-template-columns: 1.35fr 1fr .95fr .95fr .95fr;
+      gap: 20px;
+      font-size: 13px
+    }
+
+    .ftr h3 {
+      font-size: 14px;
+      margin-bottom: 10px
+    }
+
+    .ftr ul {
+      gap: 6px
+    }
+
+    @media (max-width:980px) {
+      .ftr-g {
+        grid-template-columns: 1fr 1fr
+      }
     }
   </style>
 </head>
@@ -5886,7 +5533,7 @@
   <header class="hdr">
     <div class="wrap hdr-in">
       <a class="logo" href="#/" aria-label="SmartBooks – Trang chủ"><img src="assets/logo-smartbooks.png"
-          alt="SmartBooks" width="288" height="22"><span>Sự lựa chọn thông minh</span></a>
+          alt="SmartBooks" width="288" height="22"></a>
       <nav class="mainnav" aria-label="Điều hướng chính">
         <ul class="nav">
           <li><button class="nav-a" type="button" data-menu="mega" data-top="sp" aria-expanded="false"
@@ -5898,11 +5545,7 @@
               aria-controls="drop-tn">Tin tức &amp; Tài liệu <svg class="chev" viewBox="0 0 10 10" aria-hidden="true">
                 <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" />
               </svg></button>
-            <div class="drop" id="drop-tn"><a href="#/tin-tuc-tai-lieu/tin-tuc">Tin tức<small>Hoạt động của
-                  SmartBooks</small></a><a href="#/tin-tuc-tai-lieu/tap-huan">Tập huấn, sự kiện<small>Khóa tập huấn chế
-                  độ, chính sách</small></a><a href="#/tin-tuc-tai-lieu/video">Video<small>Giới thiệu sản phẩm, triển
-                  khai</small></a><a href="#/tin-tuc-tai-lieu/tai-lieu">Tài liệu<small>Văn bản, chế độ kế
-                  toán</small></a></div>
+            <div class="drop" id="drop-tn"><a href="#/tin-tuc-tai-lieu/tin-tuc" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg>Tin tức</a><a href="#/tin-tuc-tai-lieu/tap-huan" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Tập huấn, sự kiện</a><a href="#/tin-tuc-tai-lieu/bao-chi" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V7m2 13a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/></svg>Báo chí</a><a href="#/tin-tuc-tai-lieu/video" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>Video</a><a href="#/tin-tuc-tai-lieu/tai-lieu" style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Tài liệu</a></div>
           </li>
           <li><button class="nav-a" type="button" data-menu="drop-ve" data-top="ve" aria-expanded="false"
               aria-controls="drop-ve">Về SmartBooks <svg class="chev" viewBox="0 0 10 10" aria-hidden="true">
@@ -6570,7 +6213,7 @@
         $('#drawer').innerHTML =
           '<details><summary>Sản phẩm</summary><div class="sub"><a href="#/san-pham">Tất cả sản phẩm</a>' + sub + '</div></details>' +
           '<a href="#/giai-phap">Giải pháp</a>' +
-          '<details><summary>Tin tức &amp; Tài liệu</summary><div class="sub"><a href="#/tin-tuc-tai-lieu/tin-tuc">Tin tức</a><a href="#/tin-tuc-tai-lieu/tap-huan">Tập huấn, sự kiện</a><a href="#/tin-tuc-tai-lieu/video">Video</a><a href="#/tin-tuc-tai-lieu/tai-lieu">Tài liệu</a></div></details>' +
+          '<details><summary>Tin tức &amp; Tài liệu</summary><div class="sub"><a href="#/tin-tuc-tai-lieu/tin-tuc">Tin tức</a><a href="#/tin-tuc-tai-lieu/tap-huan">Tập huấn, sự kiện</a><a href="#/tin-tuc-tai-lieu/bao-chi">Báo chí</a><a href="#/tin-tuc-tai-lieu/video">Video</a><a href="#/tin-tuc-tai-lieu/tai-lieu">Tài liệu</a></div></details>' +
           '<details><summary>Về SmartBooks</summary><div class="sub"><a href="#/ve-smartbooks">Giới thiệu</a><a href="#/ve-smartbooks/lich-su">Lịch sử</a><a href="#/ve-smartbooks/giai-thuong">Giải thưởng</a><a href="#/ve-smartbooks/khach-hang">Khách hàng</a><a href="#/ve-smartbooks/tuyen-dung">Tuyển dụng</a></div></details>' +
           '<a href="#/lien-he">Liên hệ</a>' +
           '<div class="cta"><a class="btn btn-o" href="#/dung-thu">Dùng thử</a><a class="btn btn-p" href="#/dat-lich-demo">Đặt lịch demo</a><a class="btn btn-w" style="border-color:var(--line)" href="tel:19001821">Gọi ' + SITE.hotline + '</a></div>';
@@ -6623,10 +6266,11 @@
           '<li><a href="#/giai-phap">Kế toán hành chính sự nghiệp</a></li>' +
           '<li><a href="#/giai-phap">Doanh nghiệp</a></li>' +
           '<li><a href="#/giai-phap">Chuyển đổi số</a></li>' +
-          '</ul>' +
-          '<h3 class="mt3">Tài nguyên</h3><ul>' +
+          '</ul></div>' +
+          '<div><h3>Tin tức &amp; Tài liệu</h3><ul>' +
           '<li><a href="#/tin-tuc-tai-lieu/tin-tuc">Tin tức</a></li>' +
           '<li><a href="#/tin-tuc-tai-lieu/tap-huan">Tập huấn, sự kiện</a></li>' +
+          '<li><a href="#/tin-tuc-tai-lieu/bao-chi">Báo chí</a></li>' +
           '<li><a href="#/tin-tuc-tai-lieu/video">Video</a></li>' +
           '<li><a href="#/tin-tuc-tai-lieu/tai-lieu">Tài liệu</a></li>' +
           '</ul></div>' +
@@ -6925,9 +6569,8 @@
         ];
         var ecoSlides = ECO.map(function (e) {
           var href = e.slug ? '#/san-pham/' + e.slug : '#/san-pham';
-          return '<div class="eco-slide"><a class="eco-card" href="' + href + '">' +
-            '<img class="eco-card-bg" src="' + e.img + '" alt="" loading="lazy" decoding="async">' +
-            '<span class="eco-card-veil"></span>' +
+          return '<div class="eco-slide"><a class="eco-card" href="' + href + '" style="position:relative;overflow:hidden">' +
+            '<img src="' + e.img + '" alt="" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.14;pointer-events:none">' +
             '<div class="eco-card-top">' +
             '<div class="eco-card-icon" style="background:' + e.bg + ';color:' + e.fg + '">' + (e.logo ? '<img src="' + e.logo + '" alt="' + esc(e.title) + '" style="width:38px;height:38px;object-fit:contain">' : icon(e.ic)) + '</div>' +
             '<div><h3 class="eco-card-title">' + esc(e.title) + '</h3><p class="eco-card-hint">' + esc(e.hint) + '</p></div>' +
@@ -6937,24 +6580,10 @@
             '<span>Tìm hi\u1ec3u th\u00eam \u2192</span></div>' +
             '</a></div>';
         }).join('');
-        var PRESS = [
-          { src: 'congthuong.vn', img: 'assets/NAM_4198.JPG', title: 'SmartBooks được vinh danh Doanh nghiệp Công nghiệp, Thương mại, Dịch vụ Việt Nam tiêu biểu 2026', url: 'https://congthuong.vn/smartbooks-duoc-vinh-danh-doanh-nghiep-cong-nghiep-thuong-mai-dich-vu-viet-nam-tieu-bieu-2026-485030.html' },
-          { src: 'congthuong.vn', img: 'assets/a-cong-nghe-18115357.webp', title: 'Giải thưởng Công nghiệp, Thương mại, Dịch vụ Việt Nam — Động lực đổi mới và phát triển bền vững', url: 'https://congthuong.vn/giai-thuong-cong-nghiep-thuong-mai-dich-vu-viet-nam-dong-luc-doi-moi-va-phat-trien-ben-vung-485606.html' },
-          { src: 'vinasa.org.vn', img: 'assets/saokhue.jpg', title: 'PABMIS Ecosystem xuất sắc được trao Giải thưởng Sao Khuê 2025', url: 'https://vinasa.org.vn/vinasa/4/3076/4213/18986/Tin-chuyen-nganh/He-sinh-thai-so-Quan-ly-du-an-dau-tu-cong-PABMIS-Ecosystem-xuat-sac-duoc-trao-Giai-thuong-Sao-Khue-2025.aspx' },
-          { src: 'giaithuongsaokhue.vn', img: 'assets/saokhue1.jpg', title: 'PABMIS Ecosystem xuất sắc được trao Giải thưởng Sao Khuê 2025', url: 'https://giaithuongsaokhue.vn/he-sinh-thai-so-quan-ly-du-an-dau-tu-cong-pabmis-ecosystem-xuat-sac-duoc-trao-giai-thuong-sao-khue-2025/' }
-        ];
-        var pressCards = PRESS.map(function (a) {
-          return '<a class="press-card" href="' + a.url + '" target="_blank" rel="noopener">' +
-            '<div class="press-ph"><img src="' + a.img + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.style.display=\'none\'">' +
-            '<div class="press-ph-fallback">' + icon('award') + '</div></div>' +
-            '<span class="press-src">' + esc(a.src) + '</span>' +
-            '<p class="press-title">' + esc(a.title) + '</p>' +
-            '<span class="press-cta">\u0110\u1ecdc b\u00e0i vi\u1ebft \u2197</span></a>';
-        }).join('');
+        var pressCards = PRESS.map(pressCard).join('');
         var STATS = [
           { ic: 'award', num: 19, disp: '19', suf: ' n\u0103m', lbl: 'Kinh nghi\u1ec7m' },
-          { ic: 'bank', num: 4000, disp: '4.000', suf: '+', lbl: '\u0110\u01a1n v\u1ecb' },
-          { ic: 'pin', num: 34, disp: '34', suf: '', lbl: 'T\u1ec9nh, th\u00e0nh ph\u1ed1' }
+          { ic: 'bank', num: 4000, disp: '4.000', suf: '+', lbl: '\u0110\u01a1n v\u1ecb' }
         ];
         var statsBoxes = STATS.map(function (s) {
           return '<div class="stat-box"><span class="stat-icon">' + icon(s.ic) + '</span>' +
@@ -6977,7 +6606,7 @@
           '<div class="sec-head" style="margin-bottom:20px;align-items:center"><div><h2 class="mb0">Tin t\u1ee9c v\u00e0 t\u1eadp hu\u1ea5n</h2></div><a class="link-arrow" href="#/tin-tuc-tai-lieu">T\u1ea5t c\u1ea3 tin t\u1ee9c, t\u00e0i li\u1ec7u \u2192</a></div>' +
           '<div class="grid g4">' + latest.map(function (n) { return newsCard(n, true); }).join('') + '</div></div></section>' +
           '<section class="press-sec"><div class="wrap">' +
-          '<div style="text-align:center;margin-bottom:16px"><h2>B\u00e1o ch\u00ed n\u00f3i v\u1ec1 SmartBooks</h2></div>' +
+          '<div class="sec-head" style="margin-bottom:20px;align-items:center"><div><h2 class="mb0">B\u00e1o ch\u00ed n\u00f3i v\u1ec1 SmartBooks</h2></div><a class="link-arrow" href="#/tin-tuc-tai-lieu/bao-chi">T\u1ea5t c\u1ea3 b\u00e0i b\u00e1o \u2192</a></div>' +
           '<div class="press-grid">' + pressCards + '</div></div></section>';
       }
 
@@ -7052,71 +6681,17 @@
       }
       function pSolutions() {
         var S = [
-          { t: 'Cơ quan quản lý tài chính, đầu tư', d: 'Thẩm định, phê duyệt hồ sơ và kế hoạch vốn trên một nền tảng.', k: ['pfmis', 'pabmis'], img: 'assets/eco/eco-pfmis.png' },
-          { t: 'Chủ đầu tư, Ban quản lý dự án', d: 'Hồ sơ, hợp đồng, khối lượng, giải ngân và kế toán dự án.', k: ['pfmis', 'pabmis', 'project-finance'], img: 'assets/eco/eco-pabmis.png' },
-          { t: 'Đơn vị hành chính sự nghiệp', d: 'Dự toán, thu chi, quyết toán và hợp nhất báo cáo tài chính.', k: ['anu-online', 'plus-2018', 'plus-plus-2018'], img: 'assets/eco/eco-hcsn.png' },
-          { t: 'Doanh nghiệp nhỏ và vừa', d: 'Mua bán hàng, kho, tài sản, tiền lương, giá thành và thuế.', k: ['sme-2017'], img: 'assets/eco/eco-sme.png' },
-          { t: 'Bệnh viện, cơ sở khám chữa bệnh', d: 'Liên lạc đa kênh, thiết bị IoT và Trung tâm điều hành IOC.', k: ['smart-hospital'], img: 'assets/eco/eco-benh-vien.png' },
-          { t: 'Nhà trường', d: 'Quản lý, điều hành và kết nối với phụ huynh, học sinh.', k: ['truong-hoc-thong-minh'], img: 'assets/eco/eco-nha-truong.png' }
+          ['Cơ quan quản lý tài chính, đầu tư', 'HĐND, UBND, Sở Tài chính, Kho bạc và các cơ quan quản lý đầu tư theo dõi, thẩm định, phê duyệt hồ sơ và kế hoạch vốn.', ['pfmis', 'pabmis'], 'bank'],
+          ['Chủ đầu tư, Ban quản lý dự án', 'Lập hồ sơ dự án, theo dõi hợp đồng, khối lượng, giải ngân; kế toán dự án đầu tư công theo chế độ hiện hành.', ['pfmis', 'pabmis', 'project-finance'], 'tool'],
+          ['Đơn vị hành chính sự nghiệp', 'Hạch toán kế toán, quản lý dự toán, thu chi, quyết toán và hợp nhất báo cáo tài chính cho đơn vị cấp trên.', ['anu-online', 'plus-2018', 'plus-plus-2018'], 'ledger'],
+          ['Doanh nghiệp nhỏ và vừa', 'Kế toán mua hàng, bán hàng, kho, tài sản, tiền lương, giá thành và thuế.', ['sme-2017'], 'case'],
+          ['Bệnh viện, cơ sở khám chữa bệnh', 'Định hướng kết nối liên lạc đa kênh, thiết bị IoT và Trung tâm điều hành IOC.', ['smart-hospital'], 'shield'],
+          ['Nhà trường', 'Định hướng ứng dụng công nghệ số trong quản lý, điều hành và kết nối với phụ huynh, học sinh.', ['truong-hoc-thong-minh'], 'users']
         ];
-        var mark = function (k) {
-          var p = P[k];
-          return p.logo
-            ? '<img class="sol-chip-logo" src="' + p.logo + '" alt="" loading="lazy" decoding="async">'
-            : '<span class="sol-chip-mono" style="background:' + p.color + '">' + esc(p.mono) + '</span>';
-        };
-        var cards = S.map(function (s) {
-          return '<article class="sol-card">' +
-            '<div class="sol-card-media">' +
-            '<img src="' + s.img + '" alt="" loading="lazy" decoding="async">' +
-            '<span class="sol-card-veil"></span>' +
-            '<h3>' + esc(s.t) + '</h3>' +
-            '</div>' +
-            '<div class="sol-card-body">' +
-            '<p>' + esc(s.d) + '</p>' +
-            '<div class="sol-chips">' + s.k.map(function (k) {
-              return '<a class="sol-chip" href="#/san-pham/' + k + '">' + mark(k) + '<span>' + esc(P[k].name) + '</span>' + badge(P[k]) + '</a>';
-            }).join('') + '</div>' +
-            '</div></article>';
-        }).join('');
-
-        var FLOW = [
-          ['01', 'Khảo sát', 'Nắm quy mô, nghiệp vụ và hiện trạng dữ liệu.', '#FF8A3D'],
-          ['02', 'Triển khai', 'Cài đặt, cấu hình, chuyển đổi số liệu đầu kỳ.', '#F2601A'],
-          ['03', 'Đào tạo', 'Tại đơn vị, trực tuyến hoặc tập huấn tập trung.', '#1E9E7A'],
-          ['04', 'Đồng hành', 'Hỗ trợ nghiệp vụ, nâng cấp khi chính sách đổi.', '#2E7FB8']
-        ];
-        var flow = '<ol class="sol-flow">' + FLOW.map(function (f) {
-          return '<li style="--sc:' + f[3] + '"><span class="sol-step">' + f[0] + '</span>' +
-            '<h4>' + esc(f[1]) + '</h4><p>' + esc(f[2]) + '</p><span class="sol-flow-bar"></span></li>';
-        }).join('') + '</ol>';
-
-        var STATS = [
-          { ic: 'award', num: 19, disp: '19', suf: ' năm', lbl: 'Kinh nghiệm' },
-          { ic: 'bank', num: 4000, disp: '4.000', suf: '+', lbl: 'Đơn vị' },
-          { ic: 'pin', num: 34, disp: '34', suf: '', lbl: 'Tỉnh, thành phố' },
-          { ic: 'award', num: AWARD_ORDER.length, disp: String(AWARD_ORDER.length), suf: '', lbl: 'Giải thưởng' }
-        ];
-        var stats = '<div class="stats-inline sol-statrow">' + STATS.map(function (x) {
-          return '<div class="stat-box"><span class="stat-icon">' + icon(x.ic) + '</span>' +
-            '<div class="stat-info"><span class="stat-val"><b class="count-num" data-to="' + x.num + '" data-disp="' + x.disp + '">' + x.disp + '</b>' + esc(x.suf) + '</span>' +
-            '<span class="stat-lbl">' + esc(x.lbl) + '</span></div></div>';
-        }).join('') + '</div>';
-
-        return '<section class="sol-hero">' +
-          '<img class="sol-hero-bg" src="assets/eco/eco-hero-giaiphap.png" alt="" decoding="async">' +
-          '<span class="sol-hero-veil"></span>' +
-          '<div class="wrap sol-hero-in">' +
-          '<p class="sol-kicker">Giải pháp theo đối tượng sử dụng</p>' +
-          '<h1>Chuyển đổi số tài chính công, đầu tư công và doanh nghiệp</h1>' +
-          '<p class="sol-sub">Một nền tảng, dữ liệu xuyên suốt từ lập kế hoạch đến quyết toán.</p>' +
-          '<div class="sol-cta"><a class="btn btn-p" href="#/lien-he">Nhận tư vấn</a><a class="btn btn-g" href="#/san-pham">Xem sản phẩm</a></div>' +
-          stats +
-          '</div></section>' +
-          '<section class="sec-s"><div class="wrap">' +
-          '<div class="sol-grid">' + cards + '</div>' +
-          '<section class="blk mt3"><h2>Lộ trình triển khai</h2>' + flow + '</section>' +
-          '</div></section>' +
+        return '<section class="sec-s"><div class="wrap"><div class="grid g3">' + S.map(function (s, i) {
+          return '<div class="card ih"><div class="ico ' + ['ico-or', 'ico-gr', 'ico-gr', 'ico-gy', 'ico-or', 'ico-gy'][i] + '">' + icon(s[3]) + '</div><h3>' + esc(s[0]) + '</h3><p>' + esc(s[1]) + '</p><div class="chips mt2">' + s[2].map(function (k) { return '<a class="chip" href="#/san-pham/' + k + '">' + esc(P[k].name) + badge(P[k]) + '</a>'; }).join('') + '</div></div>';
+        }).join('') + '</div>' +
+          '<section class="blk mt3"><h2>Dịch vụ đi kèm mọi giải pháp</h2><div class="aud"><div class="card"><h4>Tư vấn và triển khai</h4><p>Tư vấn, cài đặt, triển khai, chuyển giao phù hợp với công việc thực tế của đơn vị.</p></div><div class="card"><h4>Đào tạo</h4><p>Trực tiếp tại đơn vị, trực tuyến hoặc đào tạo tập trung; tập huấn chế độ, chính sách mới.</p></div><div class="card"><h4>Hỗ trợ vận hành</h4><p>Bảo hành, bảo trì, hỗ trợ kỹ thuật và tư vấn nghiệp vụ; nâng cấp khi chính sách thay đổi.</p></div><div class="card"><h4>Dịch vụ số liệu</h4><p>Nhập liệu, đối chiếu và cân đối số liệu kế toán theo nhu cầu.</p></div></div></section></div></section>' +
           ctaBand('Cần tư vấn giải pháp cho đơn vị?', 'Mô tả nhu cầu, SmartBooks sẽ tư vấn sản phẩm và lộ trình phù hợp.');
       }
       var RES = '#/tin-tuc-tai-lieu', RES_NAME = 'Tin tức & Tài liệu';
@@ -7130,8 +6705,23 @@
         }
         return out + (page < pages ? link(page + 1, 'Sau ›', ' rel="next"') : '<span class="off">Sau ›</span>') + '</nav>';
       }
+      var PRESS = [
+        { src: 'congthuong.vn', img: 'assets/NAM_4198.JPG', title: 'SmartBooks được vinh danh Doanh nghiệp Công nghiệp, Thương mại, Dịch vụ Việt Nam tiêu biểu 2026', url: 'https://congthuong.vn/smartbooks-duoc-vinh-danh-doanh-nghiep-cong-nghiep-thuong-mai-dich-vu-viet-nam-tieu-bieu-2026-485030.html' },
+        { src: 'congthuong.vn', img: 'assets/a-cong-nghe-18115357.webp', title: 'Giải thưởng Công nghiệp, Thương mại, Dịch vụ Việt Nam — Động lực đổi mới và phát triển bền vững', url: 'https://congthuong.vn/giai-thuong-cong-nghiep-thuong-mai-dich-vu-viet-nam-dong-luc-doi-moi-va-phat-trien-ben-vung-485606.html' },
+        { src: 'vinasa.org.vn', img: 'assets/saokhue.jpg', title: 'PABMIS Ecosystem xuất sắc được trao Giải thưởng Sao Khuê 2025', url: 'https://vinasa.org.vn/vinasa/4/3076/4213/18986/Tin-chuyen-nganh/He-sinh-thai-so-Quan-ly-du-an-dau-tu-cong-PABMIS-Ecosystem-xuat-sac-duoc-trao-Giai-thuong-Sao-Khue-2025.aspx' },
+        { src: 'giaithuongsaokhue.vn', img: 'assets/saokhue1.jpg', title: 'PABMIS Ecosystem xuất sắc được trao Giải thưởng Sao Khuê 2025', url: 'https://giaithuongsaokhue.vn/he-sinh-thai-so-quan-ly-du-an-dau-tu-cong-pabmis-ecosystem-xuat-sac-duoc-trao-giai-thuong-sao-khue-2025/' }
+      ];
+      function pressCard(a) {
+        return '<a class="press-card" href="' + a.url + '" target="_blank" rel="noopener">' +
+          '<div class="press-ph"><img src="' + a.img + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.style.display=\'none\'">' +
+          '<div class="press-ph-fallback">' + icon('award') + '</div></div>' +
+          '<span class="press-src">' + esc(a.src) + '</span>' +
+          '<p class="press-title">' + esc(a.title) + '</p>' +
+          '<span class="press-cta">\u0110\u1ecdc b\u00e0i vi\u1ebft \u2197</span></a>';
+      }
+
       function pResources(type, q) {
-        var types = [['', 'Tất cả'], ['tin-tuc', 'Tin tức'], ['tap-huan', 'Tập huấn, sự kiện'], ['video', 'Video'], ['tai-lieu', 'Tài liệu']];
+        var types = [['', 'Tất cả'], ['tin-tuc', 'Tin tức'], ['tap-huan', 'Tập huấn, sự kiện'], ['bao-chi', 'Báo chí'], ['video', 'Video'], ['tai-lieu', 'Tài liệu']];
         var map = { 'tin-tuc': 'tin', 'tap-huan': 'taphuan', 'tai-lieu': 'tailieu' };
         if (type && !types.some(function (t) { return t[0] === type; })) return pNotFound();
         var sp = q.sp && P[q.sp] ? q.sp : '';
@@ -7141,10 +6731,11 @@
         var opts = '<option value="">Tất cả sản phẩm</option>' + PRODUCTS.map(function (p) { return '<option value="' + p.slug + '"' + (sp === p.slug ? ' selected' : '') + '>' + esc(p.name) + '</option>'; }).join('');
         var base = RES + (type ? '/' + type : '') + (sp ? '?sp=' + sp : '');
         var side = '<nav class="sidenav" aria-label="Tin tức &amp; Tài liệu">' + types.map(function (t) { return '<a href="' + RES + (t[0] ? '/' + t[0] : '') + (sp ? '?sp=' + sp : '') + '"' + (t[0] === type ? ' aria-current="page"' : '') + '>' + t[1] + '</a>'; }).join('') + '</nav>';
-        var count = type === 'video' ? vids.length : items.length;
-        var filt = '<div class="filters"><label for="res-sp">Lọc theo sản phẩm</label><select id="res-sp" class="select" data-type="' + type + '">' + opts + '</select>' + (type === 'video' ? '<span class="muted" style="font-size:14px">' + count + ' video</span>' : '') + '</div>';
+        var count = type === 'video' ? vids.length : (type === 'bao-chi' ? PRESS.length : items.length);
+        var filt = type === 'bao-chi' ? '' : '<div class="filters"><label for="res-sp">Lọc theo sản phẩm</label><select id="res-sp" class="select" data-type="' + type + '">' + opts + '</select>' + (type === 'video' ? '<span class="muted" style="font-size:14px">' + count + ' video</span>' : '') + '</div>';
         var body = '';
-        if (type === 'video') body = vids.length ? '<div class="grid g3">' + vids.map(videoCard).join('') + '</div>' : emptyRes();
+        if (type === 'bao-chi') body = '<div class="press-grid">' + PRESS.map(pressCard).join('') + '</div>';
+        else if (type === 'video') body = vids.length ? '<div class="grid g3">' + vids.map(videoCard).join('') + '</div>' : emptyRes();
         else {
           var per = type === 'tai-lieu' ? 12 : 9, pages = Math.max(1, Math.ceil(items.length / per));
           if (page > pages) page = pages;
